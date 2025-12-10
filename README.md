@@ -40,7 +40,8 @@ Bienvenido a mi perfil de GitHub **:octocat:**
 ![Windows](https://img.shields.io/badge/-Windows-00A4EF?style=flat&logo=windows&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 
-## Estadísticas de GitHub  📈  
+<!-- ## Estadísticas de GitHub  📈  
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=JAPachas&show_icons=true&hide_title=true&count_private=true&hide=prs)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JAPachas&layout=compact&langs_count=6&theme=radical)  
+ -->
